@@ -1,0 +1,195 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "be547ab4-1a6e-4516-87d3-4f5ae7477ef5",
+   "metadata": {
+    "scrolled": true
+   },
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello Zara\n",
+      "Hello Zara, welcome to Python programming\n"
+     ]
+    }
+   ],
+   "source": [
+    "#1st questen ans\n",
+    "\n",
+    "\n",
+    "str1 = \"Hello \"\n",
+    "name = \"Zara\"\n",
+    "\n",
+    "result = str1 + name\n",
+    "print(result)\n",
+    "\n",
+    "str3 = \", welcome to Python programming\"\n",
+    "\n",
+    "final_result = result + str3\n",
+    "print(final_result)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "ed976f1d-1d39-42be-b8ea-4802eea5284c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "First character: H\n",
+      "Last character: g\n",
+      "First 5 characters: Hello\n",
+      "Last 11 characters: programming\n",
+      "Reverse string: gnimmargorp nohtyP ot emoclew ,araZ olleH\n",
+      "Python: Python\n"
+     ]
+    }
+   ],
+   "source": [
+    "#2nd questen ans\n",
+    "\n",
+    "\n",
+    "\n",
+    "s = \"Hello Zara, welcome to Python programming\"\n",
+    "\n",
+    "# a. First character\n",
+    "print(\"First character:\", s[0])\n",
+    "\n",
+    "# b. Last character\n",
+    "print(\"Last character:\", s[-1])\n",
+    "\n",
+    "# c. First 5 characters\n",
+    "print(\"First 5 characters:\", s[:5])\n",
+    "\n",
+    "# d. Last 11 characters\n",
+    "print(\"Last 11 characters:\", s[-11:])\n",
+    "\n",
+    "# e. Reverse the string\n",
+    "print(\"Reverse string:\", s[::-1])\n",
+    "\n",
+    "# f. Print Python word\n",
+    "start = s.index(\"Python\")\n",
+    "print(\"Python:\", s[start:start+6])\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "2def23c7-6159-4281-9fe9-12c2d21d19a8",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Uppercase: PYTHON BEGINNER TUTORIAL\n",
+      "Lowercase: python beginner tutorial\n",
+      "Capitalize: Python beginner tutorial\n",
+      "Count of t: 3\n",
+      "Replace: Machine Learning beginner tutorial\n"
+     ]
+    }
+   ],
+   "source": [
+    "#3rd qusten ans \n",
+    "#Tuples\n",
+    "\n",
+    "strM = \"Python beginner tutorial\"\n",
+    "\n",
+    "# a. Convert to uppercase\n",
+    "print(\"Uppercase:\", strM.upper())\n",
+    "\n",
+    "# b. Convert to lowercase\n",
+    "print(\"Lowercase:\", strM.lower())\n",
+    "\n",
+    "# c. Capitalize the sentence\n",
+    "print(\"Capitalize:\", strM.capitalize())\n",
+    "\n",
+    "# d. Count occurrences of character 't'\n",
+    "print(\"Count of t:\", strM.count('t'))\n",
+    "\n",
+    "# e. Replace Python with Machine Learning\n",
+    "print(\"Replace:\", strM.replace(\"Python\", \"Machine Learning\"))\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "f995fe00-d0b5-4215-94e8-601e04613511",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Combined tuple: (10, 20, 30, 40, 50, 60)\n",
+      "Repeated tuple: (10, 20, 30, 40, 50, 60, 10, 20, 30, 40, 50, 60, 10, 20, 30, 40, 50, 60)\n",
+      "Third element: 30\n",
+      "First three elements: (10, 20, 30)\n",
+      "Last three elements: (40, 50, 60)\n"
+     ]
+    }
+   ],
+   "source": [
+    "#4th questen ans\n",
+    "\n",
+    "# Create two tuples\n",
+    "t1 = (10, 20, 30)\n",
+    "t2 = (40, 50, 60)\n",
+    "\n",
+    "# a. Concatenate two tuples\n",
+    "t_combine = t1 + t2\n",
+    "print(\"Combined tuple:\", t_combine)\n",
+    "\n",
+    "# b. Repeat elements 3 times\n",
+    "print(\"Repeated tuple:\", t_combine * 3)\n",
+    "\n",
+    "# c. Access 3rd element\n",
+    "print(\"Third element:\", t_combine[2])\n",
+    "\n",
+    "# d. Access first three elements\n",
+    "print(\"First three elements:\", t_combine[:3])\n",
+    "\n",
+    "# e. Access last three elements\n",
+    "print(\"Last three elements:\", t_combine[-3:])\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "334df901-c4ef-49cf-aa75-441a7b0d1270",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "anaconda-2022.05-py39",
+   "language": "python",
+   "name": "conda-env-anaconda-2022.05-py39-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.9.12"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
